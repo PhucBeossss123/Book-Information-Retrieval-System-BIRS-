@@ -1,0 +1,39 @@
+query_id	doc_id	score	rank	title
+q1	in-a-dark-dark-wood_963	0.7628	1	In a Dark, Dark Wood
+q1	in-her-wake_980	0.1391	2	In Her Wake
+q1	the-past-never-ends_942	0.0940	3	The Past Never Ends
+q1	the-black-maria_991	0.0364	4	The Black Maria
+q1	olio_984	0.0341	5	Olio
+q1	the-torch-is-passed-a-harding-family-story_945	0.0331	6	The Torch Is Passed: A Harding Family Story
+q2	the-five-love-languages-how-to-express-heartfelt-commitment-to-your-mate_969	0.2234	1	The Five Love Languages: How to Express Heartfelt Commitment to Your Mate
+q2	when-we-collided_955	0.1233	2	When We Collided
+q2	birdsong-a-story-in-pictures_975	0.1119	3	Birdsong: A Story in Pictures
+q2	the-boys-in-the-boat-nine-americans-and-their-epic-quest-for-gold-at-the-1936-berlin-olympics_992	0.0927	4	The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics
+q2	black-dust_976	0.0833	5	Black Dust
+q2	the-pioneer-woman-cooks-dinnertime-comfort-classics-freezer-food-16-minute-meals-and-other-delicious-ways-to-solve-supper_943	0.0823	6	The Pioneer Woman Cooks: Dinnertime: Comfort Classics, Freezer Food, 16-Minute Meals, and Other Delicious Ways to Solve Supper!
+q2	we-love-you-charlie-freeman_954	0.0808	7	We Love You, Charlie Freeman
+q2	the-natural-history-of-us-the-fine-art-of-pretending-2_941	0.0750	8	The Natural History of Us (The Fine Art of Pretending #2)
+q2	this-one-summer_947	0.0651	9	This One Summer
+q2	the-four-agreements-a-practical-guide-to-personal-freedom_970	0.0647	10	The Four Agreements: A Practical Guide to Personal Freedom
+q3	mesaerion-the-best-science-fiction-stories-1800-1849_983	0.2788	1	Mesaerion: The Best Science Fiction Stories 1800-1849
+q3	birdsong-a-story-in-pictures_975	0.0834	2	Birdsong: A Story in Pictures
+q3	olio_984	0.0623	3	Olio
+q3	foolproof-preserving-a-guide-to-small-batch-jams-jellies-pickles-condiments-and-more-a-foolproof-guide-to-making-small-batch-jams-jellies-pickles-condiments-and-more_978	0.0406	4	Foolproof Preserving: A Guide to Small Batch Jams, Jellies, Pickles, Condiments, and More: A Foolproof Guide to Making Small Batch Jams, Jellies, Pickles, Condiments, and More
+q3	sapiens-a-brief-history-of-humankind_996	0.0259	5	Sapiens: A Brief History of Humankind
+q4	sapiens-a-brief-history-of-humankind_996	0.0794	1	Sapiens: A Brief History of Humankind
+q4	we-love-you-charlie-freeman_954	0.0696	2	We Love You, Charlie Freeman
+q4	the-natural-history-of-us-the-fine-art-of-pretending-2_941	0.0642	3	The Natural History of Us (The Fine Art of Pretending #2)
+q4	worlds-elsewhere-journeys-around-shakespeares-globe_972	0.0386	4	Worlds Elsewhere: Journeys Around Shakespeareâs Globe
+q4	slow-states-of-collapse-poems_960	0.0381	5	Slow States of Collapse: Poems
+q4	unbound-how-eight-technologies-made-us-human-transformed-society-and-brought-our-world-to-the-brink_950	0.0341	6	Unbound: How Eight Technologies Made Us Human, Transformed Society, and Brought Our World to the Brink
+q4	maude-1883-1993she-grew-up-with-the-country_964	0.0332	7	Maude (1883-1993):She Grew Up with the country
+q4	libertarianism-for-beginners_982	0.0308	8	Libertarianism for Beginners
+q4	you-cant-bury-them-all-poems_961	0.0308	9	You can't bury them all: Poems
+q4	the-coming-woman-a-novel-based-on-the-life-of-the-infamous-feminist-victoria-woodhull_993	0.0147	10	The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull
+q5	its-only-the-himalayas_981	0.0942	1	It's Only the Himalayas
+q5	without-borders-wanderlove-1_956	0.0785	2	Without Borders (Wanderlove #1)
+q5	birdsong-a-story-in-pictures_975	0.0687	3	Birdsong: A Story in Pictures
+q5	maude-1883-1993she-grew-up-with-the-country_964	0.0393	4	Maude (1883-1993):She Grew Up with the country
+q5	how-music-works_979	0.0368	5	How Music Works
+q5	aladdin-and-his-wonderful-lamp_973	0.0327	6	Aladdin and His Wonderful Lamp
+q5	worlds-elsewhere-journeys-around-shakespeares-globe_972	0.0312	7	Worlds Elsewhere: Journeys Around Shakespeareâs Globe

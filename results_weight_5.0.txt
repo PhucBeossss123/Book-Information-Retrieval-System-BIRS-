@@ -1,0 +1,39 @@
+query_id	doc_id	score	rank	title
+q1	in-a-dark-dark-wood_963	0.8340	1	In a Dark, Dark Wood
+q1	the-past-never-ends_942	0.2524	2	The Past Never Ends
+q1	in-her-wake_980	0.1991	3	In Her Wake
+q1	the-torch-is-passed-a-harding-family-story_945	0.1281	4	The Torch Is Passed: A Harding Family Story
+q1	olio_984	0.0828	5	Olio
+q1	the-black-maria_991	0.0766	6	The Black Maria
+q2	the-five-love-languages-how-to-express-heartfelt-commitment-to-your-mate_969	0.2892	1	The Five Love Languages: How to Express Heartfelt Commitment to Your Mate
+q2	the-pioneer-woman-cooks-dinnertime-comfort-classics-freezer-food-16-minute-meals-and-other-delicious-ways-to-solve-supper_943	0.2885	2	The Pioneer Woman Cooks: Dinnertime: Comfort Classics, Freezer Food, 16-Minute Meals, and Other Delicious Ways to Solve Supper!
+q2	the-natural-history-of-us-the-fine-art-of-pretending-2_941	0.2639	3	The Natural History of Us (The Fine Art of Pretending #2)
+q2	when-we-collided_955	0.1992	4	When We Collided
+q2	we-love-you-charlie-freeman_954	0.1959	5	We Love You, Charlie Freeman
+q2	birdsong-a-story-in-pictures_975	0.1606	6	Birdsong: A Story in Pictures
+q2	this-one-summer_947	0.1563	7	This One Summer
+q2	higherselfie-wake-up-your-life-free-your-soul-find-your-tribe_957	0.1421	8	#HigherSelfie: Wake Up Your Life. Free Your Soul. Find Your Tribe.
+q2	black-dust_976	0.1376	9	Black Dust
+q2	reasons-to-stay-alive_959	0.1368	10	Reasons to Stay Alive
+q3	mesaerion-the-best-science-fiction-stories-1800-1849_983	0.3331	1	Mesaerion: The Best Science Fiction Stories 1800-1849
+q3	birdsong-a-story-in-pictures_975	0.1322	2	Birdsong: A Story in Pictures
+q3	olio_984	0.1111	3	Olio
+q3	foolproof-preserving-a-guide-to-small-batch-jams-jellies-pickles-condiments-and-more-a-foolproof-guide-to-making-small-batch-jams-jellies-pickles-condiments-and-more_978	0.0808	4	Foolproof Preserving: A Guide to Small Batch Jams, Jellies, Pickles, Condiments, and More: A Foolproof Guide to Making Small Batch Jams, Jellies, Pickles, Condiments, and More
+q3	sapiens-a-brief-history-of-humankind_996	0.0484	5	Sapiens: A Brief History of Humankind
+q4	the-natural-history-of-us-the-fine-art-of-pretending-2_941	0.2531	1	The Natural History of Us (The Fine Art of Pretending #2)
+q4	we-love-you-charlie-freeman_954	0.1847	2	We Love You, Charlie Freeman
+q4	unbound-how-eight-technologies-made-us-human-transformed-society-and-brought-our-world-to-the-brink_950	0.1147	3	Unbound: How Eight Technologies Made Us Human, Transformed Society, and Brought Our World to the Brink
+q4	slow-states-of-collapse-poems_960	0.1140	4	Slow States of Collapse: Poems
+q4	sapiens-a-brief-history-of-humankind_996	0.1019	5	Sapiens: A Brief History of Humankind
+q4	worlds-elsewhere-journeys-around-shakespeares-globe_972	0.0986	6	Worlds Elsewhere: Journeys Around Shakespeareâs Globe
+q4	you-cant-bury-them-all-poems_961	0.0885	7	You can't bury them all: Poems
+q4	maude-1883-1993she-grew-up-with-the-country_964	0.0820	8	Maude (1883-1993):She Grew Up with the country
+q4	libertarianism-for-beginners_982	0.0582	9	Libertarianism for Beginners
+q4	the-coming-woman-a-novel-based-on-the-life-of-the-infamous-feminist-victoria-woodhull_993	0.0421	10	The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull
+q5	without-borders-wanderlove-1_956	0.2130	1	Without Borders (Wanderlove #1)
+q5	its-only-the-himalayas_981	0.1274	2	It's Only the Himalayas
+q5	birdsong-a-story-in-pictures_975	0.1174	3	Birdsong: A Story in Pictures
+q5	aladdin-and-his-wonderful-lamp_973	0.0927	4	Aladdin and His Wonderful Lamp
+q5	worlds-elsewhere-journeys-around-shakespeares-globe_972	0.0912	5	Worlds Elsewhere: Journeys Around Shakespeareâs Globe
+q5	maude-1883-1993she-grew-up-with-the-country_964	0.0881	6	Maude (1883-1993):She Grew Up with the country
+q5	how-music-works_979	0.0770	7	How Music Works
